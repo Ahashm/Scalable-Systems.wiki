@@ -1,2 +1,3 @@
 **Agenda**
++ [28-10-2022](https://github.com/Ahashm/Scalable-Systems/wiki/Agenda-28-10-2022)
 + [01-11-2022](https://github.com/Ahashm/Scalable-Systems/wiki/Agenda-Skabelon)
